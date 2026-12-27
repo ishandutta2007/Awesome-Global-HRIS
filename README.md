@@ -127,4 +127,16 @@ Sorted by GitHub stars (descending). Click any star badge to view the repository
 
 ⭐ Star the repo if you find it useful!
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-HRIS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-HRIS&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global HRIS**! If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new HRIS tools
+- 📢 **Sharing** it with your People Ops, HRTech, or engineering network
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
 ## ⚠️ Disclaimer
