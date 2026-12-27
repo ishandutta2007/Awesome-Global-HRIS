@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel HR (HRIS)](https://deel.com)**  
-
-  Global-first HRIS uniting international employees, EOR hires, and contractors in one directory with localized workflows, visa/immigration tracking, and global org charts across 150+ countries.
-
-
-
-- **[HiBob (Bob)](https://hibob.com)**  
-
-  Modern cloud HRIS built for multinational and hybrid companies featuring dynamic org charts, localized time-off policies, performance cycles, compensation planning, and people analytics.
-
-
-
-- **[BambooHR](https://bamboohr.com)**  
-
-  All-in-one cloud HRIS tailored for growing organizations with centralized employee records, built-in applicant tracking (ATS), onboarding checklists, PTO management, and e-signatures.
-
-
-
-- **[Rippling HRIS](https://rippling.com)**  
-
-  Unified workforce system automating global HR records, localized policy enforcement, app/device provisioning, and payroll synchronization from a single employee graph.
-
-
-
-- **[Personio](https://personio.com)**  
-
-  European-leading cloud HRIS designed for SMEs with multi-entity employee management, recruiting pipelines, absence tracking, performance reviews, and payroll preparation.
-
-
-
-- **[Workday HCM](https://workday.com)**  
-
-  Enterprise-grade cloud human capital management platform offering global core HR, organizational modeling, workforce planning, talent management, and cross-border compliance.
-
-
-
-- **[Gusto](https://gusto.com)**  
-
-  People platform combining core HRIS, employee onboarding, benefits administration, time tracking, and domestic/international contractor and payroll workflows.
-
-
-
-- **[Remote HRIS](https://remote.com)**  
-
-  Global HRIS enabling distributed teams to manage international employees and contractors, localized onboarding, time off, and country-specific compliance in one workspace.
-
-
-
-- **[Oyster](https://oysterhr.com)**  
-
-  Global employment and HR platform streamlining cross-border onboarding, localized agreements, multi-country time-off tracking, and distributed team administration across 180+ countries.
-
-
-
-- **[Namely](https://namely.com)**  
-
-  Mid-market cloud HRIS featuring an engaging social newsfeed, customizable HR workflows, performance management, benefits enrollment, and compliance reporting.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| --- | --- | --- | --- | --- |
+| **[Workday HCM](https://workday.com)** | Enterprise-grade cloud human capital management platform offering global core HR, organizational modeling, workforce planning, talent management, and cross-border compliance. | $14–$28 PEPM (Core HCM at scale; full suite $35–$100+ PEPM; 3+ yr commitment) | No free tier or free trial; guided sales demo / contracted sandbox only | ~$38B–$40B market cap (~$9.5B annual revenue) |
+| **[Deel HR (HRIS)](https://deel.com)** | Global-first HRIS uniting international employees, EOR hires, and contractors in one directory with localized workflows, visa/immigration tracking, and global org charts across 150+ countries. | $5 PEPM (Core HRIS; Contractor $49/mo, Global Payroll $29 PEPM, EOR $599 PEPM) | No self-service free trial; paid Core HRIS starts at $5 PEPM (demo available) | $17.3B valuation (~$1.4B–$1.5B ARR) |
+| **[Rippling HRIS](https://rippling.com)** | Unified workforce system automating global HR records, localized policy enforcement, app/device provisioning, and payroll synchronization from a single employee graph. | $8 PEPM + ~$35–$40/mo base fee (Core HR; blended suite ~$20–$30+ PEPM) | No free tier or standard free trial; scheduled product demo only | $16.8B valuation ($1B+ ARR) |
+| **[Gusto](https://gusto.com)** | People platform combining core HRIS, employee onboarding, benefits administration, time tracking, and domestic/international contractor and payroll workflows. | $49/mo base + $6/mo per person (Simple / Solo; Plus $80/mo + $12/person) | No free tier or main platform free trial; select add-ons offer limited trials | $9.3B valuation ($1B+ TTM revenue) |
+| **[Personio](https://personio.com)** | European-leading cloud HRIS designed for SMEs with multi-entity employee management, recruiting pipelines, absence tracking, performance reviews, and payroll preparation. | ~$3–$5 / €5–€8 PEPM (Core HRIS; full suite €12–€20+ PEPM; 12-mo minimum) | No permanent free plan; guided sandbox / test environment trial upon request | $8.5B valuation (Private, profitable) |
+| **[HiBob (Bob)](https://hibob.com)** | Modern cloud HRIS built for multinational and hybrid companies featuring dynamic org charts, localized time-off policies, performance cycles, compensation planning, and people analytics. | $6–$16 PEPM (Base Core HR; full suite $16–$25 PEPM + 10%–20% setup fee) | No free tier or self-service free trial; annual paid contract via sales demo | $3.2B valuation ($400M+ ARR) |
+| **[Remote HRIS](https://remote.com)** | Global HRIS enabling distributed teams to manage international employees and contractors, localized onboarding, time off, and country-specific compliance in one workspace. | $0/mo (Core HRIS; Global Payroll $29 PEPM, Contractor $29/mo, EOR $599 PEPM) | Free forever Core HRIS for direct employees (excludes payroll & EOR) | $3.0B valuation ($300M+ ARR) |
+| **[BambooHR](https://bamboohr.com)** | All-in-one cloud HRIS tailored for growing organizations with centralized employee records, built-in applicant tracking (ATS), onboarding checklists, PTO management, and e-signatures. | $10–$10.25 PEPM (Core; $250/mo flat for ≤25 employees; Pro $17–$17.50 PEPM) | 7-day free trial (no permanent free tier; Core capped at 5 active job openings) | ~$1.9B est. valuation (~$274M–$358M est. ARR) |
+| **[Oyster](https://oysterhr.com)** | Global employment and HR platform streamlining cross-border onboarding, localized agreements, multi-country time-off tracking, and distributed team administration across 180+ countries. | $29/contractor/mo (Global Contractors; EOR $599–$699 PEPM) | 30-day free trial on Global Contractors; no free trial on EOR/payroll | $1.2B valuation (~$96M–$116M est. ARR) |
+| **[Namely](https://namely.com)** | Mid-market cloud HRIS featuring an engaging social newsfeed, customizable HR workflows, performance management, benefits enrollment, and compliance reporting. | $9 PEPM (Namely Now; full suite $18–$26 PEPM + 10%–25% setup fee) | No free tier or free trial; guided demo only (optimized for 25–1,000 employees) | Acquired by Vensure Employer Services ($226M prior VC funding) |
 
 
 
