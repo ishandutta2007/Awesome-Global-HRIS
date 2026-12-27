@@ -1,46 +1,41 @@
-# Awesome-Global-HRIS
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Global HRIS Banner" width="100%" />
+</p>
 
-## Top Global HRIS Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <img src="https://img.shields.io/badge/Category-Global%20HRIS%20%26%20People%20Ops-blue?style=flat-square" alt="Category" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌍 Awesome Global HRIS — Top Human Resource Information Systems (2026)
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Global Employee Directories, Multi-Country Onboarding, Leave & Attendance Tracking, Org Charts & People Operations*  
-
+**Curated Directory of Global HRIS SaaS Platforms & Open-Source HRMS GitHub Projects**  
+*Focused on Global Employee Directories, Multi-Country Onboarding, Leave & Attendance Tracking, Org Charts, Payroll & People Operations*  
 **Last updated: December 2026**
 
+This repository tracks the best **SaaS HRIS platforms** and **open-source HRMS projects** for **Global Human Resource Information Systems (HRIS)**. These tools centralize distributed employee data across borders, automate localized onboarding and offboarding workflows, manage country-specific PTO/leave policies and holiday calendars, maintain live organizational charts, and streamline people analytics and global compliance.
 
+**Top SaaS leaders** include Workday HCM, Deel HR (HRIS), Rippling HRIS, Gusto, Personio, HiBob, Remote HRIS, BambooHR, Oyster, and Namely.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Global HRIS (Human Resource Information Systems)**. These tools centralize distributed employee data across borders, automate localized onboarding and offboarding workflows, manage country-specific PTO/leave policies and holiday calendars, maintain live organizational charts, and streamline people analytics and compliance.
+**Open-source emphasis**: Below is an expanded, star-ranked directory of active open-source GitHub repositories for self-hosted HRIS platforms, modular ERP HR suites, time/attendance engines, identity provisioning, and employee self-service portals—ideal for People Ops leaders, HRIS architects, and distributed engineering teams building sovereign, vendor-lock-in-free workforce infrastructure.
 
+Contributions welcome! Open a PR to add or update entries.
 
+## 📑 Table of Contents
 
-**Examples** include Deel HR (HRIS), HiBob, BambooHR, Rippling HRIS, Personio, Workday HCM, Gusto, Remote HRIS, Oyster, and Namely (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **HRIS & HR Software market** is estimated at **$17.5B–$23B+ (2025–2026)**—scaling above **$33B** when including adjacent HCM and payroll suites—and is growing at an **8%–13.7% CAGR** driven by cloud migration and AI-powered workforce automation. The sector exhibits a **hybrid competitive structure**: **concentrated at the enterprise core** among a handful of dominant incumbents (Workday, SAP SuccessFactors, Oracle, ADP), yet **highly fragmented across SMBs and specialized niches** with 1,500+ vendors competing across global EOR, localized payroll, and point-solution People Ops tools.
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted HRIS platforms, modular ERP HR suites, global time/attendance engines, applicant tracking systems (ATS), and employee self-service portals — ideal for People Ops leaders, HRIS architects, distributed teams, and developers building sovereign, vendor-lock-in-free workforce infrastructure.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | --- | --- | --- | --- | --- |
@@ -57,166 +52,79 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
+Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.
 
-
-- **[Frappe HR (HRMS)](https://github.com)**  
-
-  Comprehensive, 100% open-source HR and payroll suite built on Frappe/ERPNext supporting multi-company org structures, leave/holiday policies, shift attendance, appraisals, and employee self-service.
-
-
-
-- **[OrangeHRM](https://github.com)**  
-
-  Battle-tested open-source HRIS featuring Personnel Information Management (PIM), multi-location leave tracking, time/attendance, recruitment, performance evaluations, and compliance reports.
-
-
-
-- **[Horilla HR](https://github.com)**  
-
-  Free, open-source Python/Django HR software covering employee onboarding, biometric/web attendance, leave management, recruitment, asset tracking, and performance appraisals.
-
-
-
-- **[Odoo Community Edition (HR Suite)](https://github.com)**  
-
-  Modular open-source business suite offering core employee directories, contracts, time off, attendance, recruitment, expenses, and appraisal apps for multi-branch teams.
-
-
-
-- **[Sentrifugo](https://github.com)**  
-
-  Configurable open-source HRMS providing employee self-service, leave management, background checks, requisitions, asset tracking, and workforce analytics.
-
-
-
-- **[IceHrm](https://github.com)**  
-
-  Open-source human resource management system designed for distributed teams with multi-country holiday calendars, attendance logs, document storage, and expense claims.
-
-
-
-- **[MintHCM](https://github.com)**  
-
-  Open-source Human Capital Management system built on Symfony/Angular focusing on candidate recruitment, onboarding workflows, competency matrices, and employee records.
-
-
-
-- **[OpenCATS](https://github.com)**  
-
-  Widely adopted open-source applicant tracking system (ATS) for managing global recruiting pipelines, job postings, candidate databases, and hiring workflows.
-
-
-
-- **[Kimai](https://github.com)**  
-
-  Open-source web-based time-tracking and workforce attendance platform supporting multi-timezone teams, overtime rules, project tracking, and granular permission roles.
-
-
-
-- **[TimeOff.Management](https://github.com)**  
-
-  Lightweight open-source absence and PTO management application supporting country-specific public holidays, allowance accruals, approval workflows, and team calendars.
-
-
-
-- **[Solidtime](https://github.com)**  
-
-  Modern, self-hosted open-source time tracker built with Laravel and Vue for distributed teams needing multi-organization member, role, and attendance management.
-
-
-
-- **[ERPNext](https://github.com)**  
-
-  Full-featured open-source ERP integrating multi-entity HR operations, department hierarchies, travel requests, expense claims, and accounting in a unified system.
-
-
-
-- **[Dolibarr ERP & CRM (HRM Module)](https://github.com)**  
-
-  Modular open-source ERP suite with built-in HRM features for employee directories, leave requests, expense reports, skill tracking, and project assignments.
-
-
-
-- **[Axelor Open Suite](https://github.com)**  
-
-  Open-source low-code/BPM ERP platform offering full HR modules for contracts, timesheets, leave workflows, recruitment, and talent management.
-
-
-
-- **[Documenso / DocuSeal](https://github.com)**  
-
-  Open-source e-signature platforms used alongside HRIS systems to automate offer letters, employment contracts, NDAs, and employee handbook acknowledgments.
-
-
-
-- **[Snipe-IT](https://github.com)**  
-
-  Open-source IT asset management platform commonly paired with HRIS platforms to track global employee laptop provisioning, checkouts, and offboarding returns.
-
-
-
-- **[Authentik / Keycloak](https://github.com)**  
-
-  Open-source Identity Providers (IdP) integrated with HRIS platforms for SCIM/LDAP user provisioning, single sign-on (SSO), and automated joiner-mover-leaver access control.
-
-
-
-- **[Outline / Wiki.js](https://github.com)**  
-
-  Collaborative open-source knowledge bases used by People Ops teams to host searchable global employee handbooks, onboarding guides, and country-specific HR policies.
-
-
-
-- **[Metabase](https://github.com)**  
-
-  Open-source business intelligence platform used to build self-hosted People Analytics dashboards for global headcount, retention, attrition, and DEI metrics.
-
-
-
-- **[n8n](https://github.com)**  
-
+- ⚡ **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hosted workflow automation platform connecting open-source HRIS databases to Slack/Teams, email notifications, IT provisioning, and document signing APIs.
 
+- 🧩 **[Odoo Community Edition (HR Suite)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Modular open-source business suite offering core employee directories, contracts, time off, attendance, recruitment, expenses, and appraisal apps for multi-branch teams.
 
+- 📈 **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Open-source business intelligence platform used to build self-hosted People Analytics dashboards for global headcount, retention, attrition, and DEI metrics.
 
-### Additional Strong Open-Source Options
+- 🏢 **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP integrating multi-entity HR operations, department hierarchies, travel requests, expense claims, and accounting in a unified system.
 
+- 📚 **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+  Collaborative open-source knowledge base used by People Ops teams to host searchable global employee handbooks, onboarding guides, and country-specific HR policies.
 
+- 🔐 **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+  Open-source Identity and Access Management (IAM) platform integrated with HRIS systems for SSO, LDAP/SCIM provisioning, and automated joiner-mover-leaver access control.
 
-- **[iDempiere](https://github.com)** for enterprise multi-organization ERP and regional HR/payroll data modeling.
+- 🛡️ **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+  Open-source Identity Provider (IdP) supporting SCIM/LDAP user provisioning, SSO, and automated onboarding/offboarding access workflows.
 
-- **[Tryton](https://github.com)** for modular Python-based business management including employee timesheets, party records, and project tracking.
+- ✍️ **[Documenso](https://github.com/documenso/documenso)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers)  
+  Open-source e-signature platform used alongside HRIS systems to automate offer letters, employment contracts, NDAs, and employee handbook acknowledgments.
 
-- **[GLPI](https://github.com)** for open-source IT service desk and employee onboarding/offboarding ticket automation.
+- 💻 **[Snipe-IT](https://github.com/snipe/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white)](https://github.com/snipe/snipe-it/stargazers)  
+  Open-source IT asset management platform commonly paired with HRIS platforms to track global employee laptop provisioning, checkouts, and offboarding returns.
 
-- **[NocoDB / Baserow](https://github.com)** for building custom People Ops trackers, country holiday matrices, and onboarding checklists over PostgreSQL.
+- 🧑‍💼 **[Frappe HR (HRMS)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Comprehensive, 100% open-source HR and payroll suite built on Frappe/ERPNext supporting multi-company org structures, leave/holiday policies, shift attendance, appraisals, and employee self-service.
 
-- Many community **SCIM 2.0 connectors**, **org-chart visualization libraries (`d3-org-chart`)**, and **GDPR employee data retention scripts** for HRIS engineering.
+- ⏱️ **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+  Modern, self-hosted open-source time tracker built with Laravel and Vue for distributed teams needing multi-organization member, role, and attendance management.
 
+- 🗂️ **[Dolibarr ERP & CRM (HRM Module)](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+  Modular open-source ERP suite with built-in HRM features for employee directories, leave requests, expense reports, skill tracking, and project assignments.
 
+- 🎫 **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+  Open-source IT service desk and asset management platform used for employee onboarding/offboarding ticket automation and hardware lifecycle tracking.
 
-**Frameworks for building custom systems**: Combine **Frappe HR** or **OrangeHRM** (core HRIS, leave & attendance engine) with **Authentik** (SCIM/SSO identity lifecycle), **Documenso** (offer letter & policy e-signatures), **Snipe-IT** (hardware asset tracking), and **Metabase** for a complete, sovereign Global HRIS platform.
+- 🚀 **[Horilla HR](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+  Free, open-source Python/Django HR software covering employee onboarding, biometric/web attendance, leave management, recruitment, asset tracking, and performance appraisals.
 
+- 🍊 **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Battle-tested open-source HRIS featuring Personnel Information Management (PIM), multi-location leave tracking, time/attendance, recruitment, performance evaluations, and compliance reports.
 
+- ⚙️ **[Axelor Open Suite](https://github.com/axelor/axelor-open-suite)** [![GitHub stars](https://img.shields.io/github/stars/axelor/axelor-open-suite?style=social&color=white)](https://github.com/axelor/axelor-open-suite/stargazers)  
+  Open-source low-code/BPM ERP platform offering full HR modules for contracts, timesheets, leave workflows, recruitment, and talent management.
 
-## How to Contribute
+- 🧊 **[IceHrm](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+  Open-source human resource management system designed for distributed teams with multi-country holiday calendars, attendance logs, document storage, and expense claims.
 
+- 📋 **[Sentrifugo](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+  Configurable open-source HRMS providing employee self-service, leave management, background checks, requisitions, asset tracking, and workforce analytics.
 
+- 🌿 **[MintHCM](https://github.com/minthcm/minthcm)** [![GitHub stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
+  Open-source Human Capital Management system focusing on candidate recruitment, onboarding workflows, competency matrices, and employee records.
+
+- 👥 **[Headcount](https://github.com/bluewave-labs/Headcount)** [![GitHub stars](https://img.shields.io/github/stars/bluewave-labs/Headcount?style=social&color=white)](https://github.com/bluewave-labs/Headcount/stargazers)  
+  Clean, modern React/Node.js open-source HR application focused on employee self-service, directory management, and time-off workflows.
+
+**Frameworks for building custom systems**: Combine **Frappe HR** or **OrangeHRM** (core HRIS, leave & attendance engine) with **Authentik** or **Keycloak** (SCIM/SSO identity lifecycle), **Documenso** (offer letter & policy e-signatures), **Snipe-IT** (hardware asset tracking), and **Metabase** for a complete, sovereign Global HRIS platform.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
+2. Add/edit entries in \README.md\ (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
 4. Submit PR with a short explanation.
 
+⭐ Star the repo if you find it useful!
 
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
+## ⚠️ Disclaimer
